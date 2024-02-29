@@ -5,7 +5,7 @@
         
         <ul>
             <li><a href="#">Home</a></li>
-            <li><a href="#">About</a></li>
+            <li><a href="https://github.com/spacecowboydoc/web-development-project2/wiki/Test-for-Chris#about-me">About</a></li>
             <li><a href="#">Contact</a></li>
 
         </ul>
