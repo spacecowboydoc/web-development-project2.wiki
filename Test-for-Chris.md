@@ -1,30 +1,11 @@
-<html>
-<body>
-<!--StartFragment-->
-<!DOCTYPE html>
---
-  | <html
-  | lang="en"
-  |  
-  | data-color-mode="auto" data-light-theme="light" data-dark-theme="dark"
-  | data-a11y-animated-images="system" data-a11y-link-underlines="true"
-  | >
-  |  
-  |  
-  |  
-  |  
-  | <head>
-
-<!--EndFragment-->
-</body>
-</html><title>Chris Quashie Portfolio</title>
+<title>Chris Quashie Portfolio</title>
  <div class="container">
     <nav>
         <img class= "logo" src="images/logo.png.png" alt="logo">
         
         <ul>
             <li><a href="#">Home</a></li>
-            <li><a href="https://github.com/spacecowboydoc/web-development-project2/wiki/Test-for-Chris#about-me">About</a></li>
+            <li><a href="#">About</a></li>
             <li><a href="#">Contact</a></li>
 
         </ul>
